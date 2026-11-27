@@ -29,6 +29,7 @@ window.produtosIniciais = [
     relacionados: ["mousepad-gamer-rhead-red", "hub-usb-8-portas", "luminaria-mesa-kaizu-led"]
   },
   {
+<<<<<<< HEAD
     id: "kit-marvo-wireless",
     nome: "Kit Teclado e Mouse Marvo Sem Fio Branco",
     preco: 149.90,
@@ -38,6 +39,8 @@ window.produtosIniciais = [
     relacionados: ["mousepad-gamer-rhead-red", "mouse-gamer-ergonomico-preto"]
   },
   {
+=======
+>>>>>>> 5bca73e3d921c0f80dec46b2a7a91a3eca11d0ed
     id: "teclado-aitek-wireless",
     nome: "Teclado Sem Fio Aitek ATE-W11 ABNT2",
     preco: 99.90,
@@ -58,15 +61,6 @@ window.produtosIniciais = [
     relacionados: ["mousepad-gamer-rhead-red", "mouse-gamer-ergonomico-preto", "hub-usb-8-portas"]
   },
   {
-    id: "porta-canetas",
-    nome: "Porta-Canetas Minimalista",
-    preco: 24.90,
-    precoEstimado: true,
-    imagens: ["https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80"],
-    descricao: "Um toque organizado para guardar canetas e pequenos materiais de escritório. Imagem ilustrativa; preço estimado.",
-    relacionados: ["planner-semanal", "kit-papelaria"]
-  },
-  {
     id: "planner-semanal",
     nome: "Planner Semanal sem Data - 80 Folhas",
     preco: 34.90,
@@ -76,6 +70,7 @@ window.produtosIniciais = [
     cores: ["Branco", "Preto", "Rosa"],
     relacionados: ["kit-papelaria", "porta-canetas", "luminaria-mesa-kaizu-led"]
   },
+<<<<<<< HEAD
   {
     id: "copo-termico",
     nome: "Copo Térmico com Tampa",
@@ -148,4 +143,6 @@ window.produtosIniciais = [
     descricao: "Caneca decorativa com tema de escritório e referência ao MPPR. Arte ilustrativa; confirme modelo e valor. Produto independente, não oficial e sem vínculo com o Ministério Público do Paraná.",
     relacionados: ["plaqueta-mppr", "bonequinho-mppr", "chaveiro-mppr"]
   }
+=======
+>>>>>>> 5bca73e3d921c0f80dec46b2a7a91a3eca11d0ed
 ];
