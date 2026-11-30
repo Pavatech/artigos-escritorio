@@ -41,7 +41,7 @@ window.produtosIniciais = [
   {
     id: "kit-completo-mesa",
     nome: "Kit Completo Mesa & Ela",
-    preco: 492.10,
+    preco: 155.00,
     precoEstimado: true,
     imagens: ["img/hub-usb-8-portas.png", "img/mousepad-gamer-rhead-red.png", "img/mouse-gamer-ergonomico-preto.png", "img/luminaria-mesa-kaizu-led.png"],
     descricao: "Kit especial com todos os itens do catálogo Mesa & Ela: Hub USB 8 portas, Mouse Pad Gamer, Mouse Ergonômico, Luminária LED, Copo Térmico, Apoio para Punho, Organizador de Cabos, Kit de Papelaria, Plaqueta MPPR, Bonequinho MPPR, Chaveiro MPPR e Caneca MPPR.",
