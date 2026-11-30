@@ -60,6 +60,13 @@ nav a:hover {
   font-weight: bold;
 }
 
+.banner strong {
+  display: block;
+  margin-top: 10px;
+  color: #603d4b;
+  font-size: 16px;
+}
+
 .pesquisa-container {
   display: flex;
   justify-content: center;

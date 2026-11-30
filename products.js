@@ -2,7 +2,7 @@ window.produtosIniciais = [
   {
     id: "hub-usb-8-portas",
     nome: "Hub USB 8 Portas 3.0/2.0 com Conector Híbrido",
-    preco: 89.90,
+    preco: 35.00,
     precoEstimado: true,
     imagens: ["img/hub-usb-8-portas.png"],
     descricao: "Hub adaptador com 8 portas USB híbridas 3.0 e 2.0, com conectores USB-C e Tipo A para expandir as conexões do computador. Preço estimado; confirme o valor antes da compra.",
@@ -11,7 +11,7 @@ window.produtosIniciais = [
   {
     id: "mousepad-gamer-rhead-red",
     nome: "Mouse Pad Gamer Rhead Red Grande 80x30cm",
-    preco: 59.90,
+    preco: 40.00,
     precoEstimado: true,
     imagens: ["img/mousepad-gamer-rhead-red.png"],
     cores: ["Preto"],
@@ -21,34 +21,12 @@ window.produtosIniciais = [
   {
     id: "mouse-gamer-ergonomico-preto",
     nome: "Mouse Sem Fio Bluetooth Recarregável Ergonômico",
-    preco: 79.90,
+    preco: 50.00,
     precoEstimado: true,
     imagens: ["img/mouse-gamer-ergonomico-preto.png"],
     cores: ["Preto"],
     descricao: "Mouse gamer sem fio com conexão Bluetooth e 2.4G, design ergonômico recarregável e uso confortável no escritório ou em jogos. Preço estimado; confirme o valor antes da compra.",
     relacionados: ["mousepad-gamer-rhead-red", "hub-usb-8-portas", "luminaria-mesa-kaizu-led"]
-  },
-  {
-<<<<<<< HEAD
-    id: "kit-marvo-wireless",
-    nome: "Kit Teclado e Mouse Marvo Sem Fio Branco",
-    preco: 149.90,
-    precoEstimado: true,
-    imagens: ["https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRS7T3NUSrUI8zOykRsS8tSNkoN3HI7hxoSdyA5Tt5SPO3XdaqHQYBiCnOB5hbkWT4cF8yRJWDP-XSzQgxoP-A4mQS-ZTenJPqDfF4A2xo8c4ZdXpqy2RUm"],
-    descricao: "Kit sem fio Marvo WS005 na cor branca, com teclado ABNT2 e mouse de 1600 DPI. Preço estimado; confirme o valor antes da venda.",
-    relacionados: ["mousepad-gamer-rhead-red", "mouse-gamer-ergonomico-preto"]
-  },
-  {
-=======
->>>>>>> 5bca73e3d921c0f80dec46b2a7a91a3eca11d0ed
-    id: "teclado-aitek-wireless",
-    nome: "Teclado Sem Fio Aitek ATE-W11 ABNT2",
-    preco: 99.90,
-    precoEstimado: true,
-    imagens: ["https://down-br.img.susercontent.com/file/sg-11134201-82584-mrc0ymq5ips1a4"],
-    cores: ["Branco", "Preto", "Rosa"],
-    descricao: "Teclado sem fio Aitek ATE-W11, layout ABNT2 e design slim. Preço estimado; confirme o valor e as cores disponíveis.",
-    relacionados: ["mouse-gamer-ergonomico-preto", "mousepad-gamer-rhead-red", "hub-usb-8-portas"]
   },
   {
     id: "luminaria-mesa-kaizu-led",
@@ -60,17 +38,6 @@ window.produtosIniciais = [
     descricao: "Luminária de mesa LED sem fio, recarregável via USB e com braço articulável, indicada para estudo, escritório e quarto. Preço estimado; confirme o valor antes da compra.",
     relacionados: ["mousepad-gamer-rhead-red", "mouse-gamer-ergonomico-preto", "hub-usb-8-portas"]
   },
-  {
-    id: "planner-semanal",
-    nome: "Planner Semanal sem Data - 80 Folhas",
-    preco: 34.90,
-    precoEstimado: true,
-    imagens: ["https://down-br.img.susercontent.com/file/sg-11134201-825zt-mm194esrfqq777"],
-    descricao: "Bloco de mesa organizador de tarefas sem data, com 80 folhas (160 páginas). Preço estimado; confirme o valor e as cores/capas disponíveis.",
-    cores: ["Branco", "Preto", "Rosa"],
-    relacionados: ["kit-papelaria", "porta-canetas", "luminaria-mesa-kaizu-led"]
-  },
-<<<<<<< HEAD
   {
     id: "copo-termico",
     nome: "Copo Térmico com Tampa",
@@ -142,7 +109,14 @@ window.produtosIniciais = [
     imagens: ["img/caneca-mppr.svg"],
     descricao: "Caneca decorativa com tema de escritório e referência ao MPPR. Arte ilustrativa; confirme modelo e valor. Produto independente, não oficial e sem vínculo com o Ministério Público do Paraná.",
     relacionados: ["plaqueta-mppr", "bonequinho-mppr", "chaveiro-mppr"]
+  },
+  {
+    id: "kit-completo-mesa",
+    nome: "Kit Completo Mesa & Ela",
+    preco: 492.10,
+    precoEstimado: true,
+    imagens: ["img/hub-usb-8-portas.png", "img/mousepad-gamer-rhead-red.png", "img/mouse-gamer-ergonomico-preto.png", "img/luminaria-mesa-kaizu-led.png"],
+    descricao: "Kit especial com todos os itens do catálogo Mesa & Ela: Hub USB 8 portas, Mouse Pad Gamer, Mouse Ergonômico, Luminária LED, Copo Térmico, Apoio para Punho, Organizador de Cabos, Kit de Papelaria, Plaqueta MPPR, Bonequinho MPPR, Chaveiro MPPR e Caneca MPPR.",
+    relacionados: ["hub-usb-8-portas", "mousepad-gamer-rhead-red", "mouse-gamer-ergonomico-preto", "luminaria-mesa-kaizu-led"]
   }
-=======
->>>>>>> 5bca73e3d921c0f80dec46b2a7a91a3eca11d0ed
 ];
